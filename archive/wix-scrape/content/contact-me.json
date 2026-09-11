@@ -1,0 +1,42 @@
+{
+  "slug": "contact-me",
+  "title": "CONTACT ME | Alaska Locker Hooking",
+  "metaDescription": null,
+  "textContent": [
+    {
+      "tag": "h2",
+      "text": "CONTACT ME"
+    },
+    {
+      "tag": "h5",
+      "text": "Donna Jacobson"
+    },
+    {
+      "tag": "h6",
+      "text": "Email: lockerhooking@yahoo.com"
+    },
+    {
+      "tag": "h6",
+      "text": "Tel: 907-348-8712 (leave a message)"
+    },
+    {
+      "tag": "h2",
+      "text": "Send me a message.....I would be happy to help you!"
+    },
+    {
+      "tag": "p",
+      "text": "Your details were sent successfully!"
+    }
+  ],
+  "links": [
+    {
+      "text": "",
+      "href": "mailto:lockerhooking@yahoo.com"
+    },
+    {
+      "text": "ockerhooking@yahoo.com",
+      "href": "mailto:ockerhooking@yahoo.com"
+    }
+  ],
+  "images": []
+}

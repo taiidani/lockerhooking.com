@@ -1,0 +1,77 @@
+baseURL = "https://taiidani.github.io/lockerhooking.com/"
+locale = "en-us"
+title = "Alaska Locker Hooking, Fiber Art, and Zentangle\u00ae"
+theme = ""
+canonifyURLs = false
+
+# Disable the default taxonomy/term machinery we don't use.
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  author = "Donna Jacobson"
+  businessName = "Alaska Locker Hooking Etc."
+  email = "lockerhooking@yahoo.com"
+  phone = "907-348-8712"
+  facebookUrl = "https://www.facebook.com/alaskalockerhooking"
+  flickrUrl = "https://www.flickr.com/photos/alaskalockerhooking/"
+  etsyUrl = "https://www.etsy.com/shop/AlaskaLockerHooking?ref=si_shop"
+  tangleAlaskaUrl = "https://www.tanglealaska.com"
+  # Formspree endpoint for the contact form. See content/contact-me.md for details.
+  formspreeId = ""
+  copyrightHolder = "Donna Jacobson"
+  copyrightBusiness = "Alaska Locker Hooking"
+
+[[menu.main]]
+  name = "Welcome"
+  pageRef = "/"
+  weight = 10
+
+[[menu.main]]
+  name = "About Me"
+  pageRef = "/about-me"
+  weight = 20
+
+[[menu.main]]
+  name = "My Etsy Shop"
+  url = "https://www.etsy.com/shop/AlaskaLockerHooking?ref=si_shop"
+  weight = 30
+
+[[menu.main]]
+  name = "My Galleries"
+  pageRef = "/galleries"
+  weight = 40
+
+[[menu.main]]
+  name = "Zentangle"
+  url = "https://www.tanglealaska.com"
+  weight = 50
+
+[[menu.main]]
+  name = "Contact Me"
+  pageRef = "/contact-me"
+  weight = 60
+
+[[menu.galleries]]
+  name = "Locker Hooking"
+  pageRef = "/galleries/locker-hooking"
+  weight = 10
+
+[[menu.galleries]]
+  name = "Felted Bowls"
+  pageRef = "/galleries/felted-bowls"
+  weight = 20
+
+[[menu.galleries]]
+  name = "Fiber Art"
+  pageRef = "/galleries/fiber-art"
+  weight = 30
+
+[[menu.galleries]]
+  name = "Alaskan Stuffies"
+  pageRef = "/galleries/alaskan-stuffies"
+  weight = 40
+
+[[menu.footer]]
+  name = "Interesting Links"
+  pageRef = "/links"
+  weight = 10

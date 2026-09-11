@@ -1,0 +1,97 @@
+{
+  "slug": "home",
+  "title": "Alaska Locker Hooking, Fiber Art, Zentangle Art",
+  "metaDescription": "Alaska Locker Hooking, Fiber Art, Zentangle, Alaskan Stuffies, Donna Jacobson, CZT (Certified Zentangle Teacher and Author in Anchorage, Alaska. Classes.",
+  "textContent": [
+    {
+      "tag": "h2",
+      "text": "Locker Hooking, Fiber Art, and Zentangle®"
+    },
+    {
+      "tag": "h3",
+      "text": "WELCOME!"
+    },
+    {
+      "tag": "h4",
+      "text": "SHOP MY"
+    },
+    {
+      "tag": "h2",
+      "text": "ETSY SHOP"
+    },
+    {
+      "tag": "h2",
+      "text": "Use the arrows to move photos! Click on photo to enlarge!"
+    },
+    {
+      "tag": "h5",
+      "text": "More Photos Here!"
+    }
+  ],
+  "links": [],
+  "images": [
+    {
+      "order": 1,
+      "title": "Locker Hooking",
+      "description": null,
+      "localFile": "01-locker-hooking.jpg",
+      "originalWidth": 400,
+      "originalHeight": 300,
+      "sourceUrl": "https://static.wixstatic.com/media/278f53_2c32e095a1754995aa80d4c20cf51bab.jpg"
+    },
+    {
+      "order": 2,
+      "title": "Clip Bowl",
+      "description": null,
+      "localFile": "02-clip-bowl.jpg",
+      "originalWidth": 600,
+      "originalHeight": 454,
+      "sourceUrl": "https://static.wixstatic.com/media/278f53_9923a057b33a448c82786d1aa04dc410.jpg"
+    },
+    {
+      "order": 3,
+      "title": "Crocheted Round Rag Rug",
+      "description": null,
+      "localFile": "03-crocheted-round-rag-rug.jpg",
+      "originalWidth": 400,
+      "originalHeight": 378,
+      "sourceUrl": "https://static.wixstatic.com/media/278f53_e52baca39519413b9b7c93260cc92c9a.jpg"
+    },
+    {
+      "order": 4,
+      "title": "Felted Nesting Bowls",
+      "description": null,
+      "localFile": "04-felted-nesting-bowls.jpg",
+      "originalWidth": 300,
+      "originalHeight": 362,
+      "sourceUrl": "https://static.wixstatic.com/media/278f53_c623642635b847e6bd25449bc8ac52cf.jpg"
+    },
+    {
+      "order": 5,
+      "title": "LH-PiecedHeart",
+      "description": null,
+      "localFile": "05-lh-piecedheart.jpg",
+      "originalWidth": 355,
+      "originalHeight": 350,
+      "sourceUrl": "https://static.wixstatic.com/media/278f53_3a225c7927884342bdcb1b753030ba79.jpg"
+    },
+    {
+      "order": 6,
+      "title": "My First Book",
+      "description": null,
+      "localFile": "06-my-first-book.jpg",
+      "originalWidth": 162,
+      "originalHeight": 210,
+      "sourceUrl": "https://static.wixstatic.com/media/278f53_4e2463d4ec404166a5b289d458deb698.jpg"
+    },
+    {
+      "order": 7,
+      "title": "Stitchie Alaskan Stuffie",
+      "description": null,
+      "localFile": "07-stitchie-alaskan-stuffie.jpg",
+      "originalWidth": 350,
+      "originalHeight": 368,
+      "sourceUrl": "https://static.wixstatic.com/media/278f53_66f122dfc9ec457f9c9c2bf89495ec86.jpg"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+<div class="contact-layout">
+  <div class="contact-details">
+    <h2>{{ site.Params.author }}</h2>
+    <p>Email: <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+    <p>Tel: <a href="tel:{{ site.Params.phone }}">{{ site.Params.phone }}</a> (leave a message)</p>
+  </div>
+  <div class="contact-form-wrap">
+    {{ with .Params.formHeading }}<h2>{{ . }}</h2>{{ end }}
+    {{ if site.Params.formspreeId }}
+      <form class="contact-form" action="https://formspree.io/f/{{ site.Params.formspreeId }}" method="POST">
+        <input type="text" name="name" placeholder="Name *" required>
+        <input type="email" name="email" placeholder="Email *" required>
+        <textarea name="message" placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+    {{ else }}
+      <p class="contact-form__note">
+        (Contact form is not yet configured -- add a Formspree form ID to
+        <code>formspreeId</code> in hugo.toml. In the meantime, please use the
+        email address above.)
+      </p>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

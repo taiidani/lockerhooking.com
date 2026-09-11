@@ -1,0 +1,18 @@
+<header class="site-header">
+  <a class="site-header__title-link" href="{{ "/" | relURL }}">
+    <img class="site-header__banner" src="{{ "images/site/header-banner.jpg" | relURL }}" alt="Alaska Locker Hooking Etc. -- Donna Jacobson, CZT" width="960" height="356">
+  </a>
+</header>
+<nav class="site-nav" aria-label="Primary">
+  <ul class="site-nav__list">
+    {{ range site.Menus.main }}
+      {{ $active := false }}
+      {{ if .Page }}
+        {{ $active = or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}
+      {{ end }}
+      <li class="site-nav__item{{ if $active }} site-nav__item--active{{ end }}">
+        <a class="site-nav__link" href="{{ .URL }}"{{ if strings.HasPrefix .URL "http" }} target="_blank" rel="noopener"{{ end }}>{{ .Name }}</a>
+      </li>
+    {{ end }}
+  </ul>
+</nav>

@@ -1,0 +1,8 @@
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+<ul class="links-list">
+  {{ range .Params.links }}
+    <li><a href="{{ .href }}" target="_blank" rel="noopener">{{ .text }}</a></li>
+  {{ end }}
+</ul>
+{{ end }}

@@ -1,0 +1,86 @@
+{
+  "_notes": "Extracted via Playwright (Chromium) at desktop viewport 1440x900 unless noted. This is a Wix 'Classic Editor' site with absolutely-positioned elements per section rather than a single fluid container, so there is no single canonical 'max-width' value the way a modern responsive site would have. The site is NOT responsive: header/footer/content pixel dimensions were identical when the viewport was narrowed to 390px (mobile) -- the layout simply doesn't reflow, and mobile visitors get the same fixed-width desktop layout (see screenshots/home-mobile-390.png, which overflows horizontally).",
+
+  "contentWidth": {
+    "viewportTested": 1440,
+    "topLevelWrapperWidth": 1440,
+    "topLevelWrapperNote": "#SITE_CONTAINER, #PAGES_CONTAINER, #SITE_PAGES, #ContainermainPage all report full-bleed width equal to the viewport (no max-width constraint at the wrapper level) -- backgrounds are full-bleed.",
+    "actualContentColumnExample": {
+      "page": "about-me",
+      "element": "main intro rich-text box (#i9gavft1_0, contains 'ABOUT ME' heading + intro paragraph)",
+      "x": 268,
+      "width": 910,
+      "rightMargin": 262,
+      "note": "Individual rich-text/content boxes are absolutely positioned with fixed pixel widths and are roughly centered. ~910px is representative of the widest single-column text block on desktop; other stacked columns (e.g. the 2-column 'Fiber Art / Locker Hooking / Alaskan Stuffies / Zentangle' blocks on About Me) are ~435-436px wide each, arranged in a 2-column layout starting around x=259 and x=745."
+    }
+  },
+
+  "backgroundColors": {
+    "body": "rgb(255, 255, 255)",
+    "bodyNote": "White base color, but see backgroundImage below -- the whole page has a subtle background image over the white color.",
+    "header": {
+      "backgroundColor": "transparent (no dedicated color layer found)",
+      "backgroundImage": null,
+      "note": "Header has no own background container; the 'header' visual look comes entirely from the banner <img> (see backgroundImages.headerBannerImage) sitting on top of the shared page background."
+    },
+    "footer": {
+      "backgroundColor": "transparent (no dedicated color layer found)",
+      "backgroundImage": null,
+      "note": "Footer also has no distinct background layer; it sits on the same shared white/background-image page background."
+    },
+    "heroSection": {
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "note": "The first content section under the header has a transparent background; it inherits the shared page background (white + wood-plank texture image, see below)."
+    }
+  },
+
+  "backgroundImages": {
+    "pageBackground": {
+      "present": true,
+      "description": "A subtle whitewashed wood-plank texture image tiled/filled behind the ENTIRE site (all pages share this one background), sitting behind the white body backgroundColor.",
+      "originalUrl": "https://static.wixstatic.com/media/147724328ad3462da9dc70cd41c1f96a.jpg",
+      "localFile": "images/_site-assets/page-background.jpg",
+      "nativeDimensions": "1980x1200"
+    },
+    "headerBannerImage": {
+      "present": true,
+      "description": "The entire header visual (purple polka-dot background + script-font 'Alaska Locker Hooking Etc. / Donna Jacobson, CZT' text + a 2x2 grid of Zentangle art thumbnails) is ONE single flattened banner image, not live text or separate images.",
+      "originalUrl": "https://static.wixstatic.com/media/278f53_f8bbe634e4a84cbebe255eac59180786.jpg",
+      "localFile": "images/_site-assets/header-logo-alaska-locker-hooking.jpg",
+      "nativeDimensions": "960x356",
+      "altText": "Alaska Locker Hooking"
+    }
+  },
+
+  "fonts": {
+    "headingFontFamilyExamples": [
+      { "selector": "h2 (e.g. 'ETSY SHOP')", "fontFamily": "\"arial black\", arial-w01-black, sans-serif" },
+      { "selector": "h3 ('WELCOME!')", "fontFamily": "\"open sans\", sans-serif" },
+      { "selector": "h5 (subheadings, e.g. 'Fiber Art')", "fontFamily": "corben, serif (varies by element, some use script/decorative fonts)" }
+    ],
+    "bodyFontFamily": "arial, \"ms pgothic\", 돋움, dotum, helvetica, sans-serif",
+    "note": "This is a hand-styled classic Wix site: font-family is set per rich-text element/run rather than globally, so headings are not consistent across the whole site (Arial Black, Open Sans, Corben, and script/decorative faces all appear depending on section). The dominant body copy font stack is the Arial/Helvetica fallback stack shown above."
+  },
+
+  "colors": {
+    "bodyText": "rgb(18, 53, 61)",
+    "defaultLinkColor": "rgb(0, 0, 238)",
+    "linkColorNote": "This is the unstyled browser-default link blue; most inline content links (About Me, Links page) are NOT explicitly restyled and simply render as default blue underlined text.",
+    "accentColorExamples": [
+      { "usage": "sage-green heading/label accent (e.g. 'ETSY SHOP', 'Fiber Art' h5 subheadings)", "color": "rgb(91, 125, 112)" },
+      { "usage": "contact page name heading ('Donna Jacobson')", "color": "#C21919 (red, from inline style)" }
+    ],
+    "buttonExamples": [
+      { "text": "MY ETSY SHOP / My Etsy Shop (footer sidebar links)", "color": "rgb(0, 0, 238)", "backgroundColor": "transparent" },
+      { "text": "SHOP MY / ETSY SHOP (home page CTA text)", "color": "rgb(91, 125, 112)", "backgroundColor": "transparent" }
+    ],
+    "note": "No solid-fill button backgrounds were found; all 'buttons' on this site are styled text links (colored/underlined text), not boxed CTA buttons with background fills."
+  },
+
+  "layout": {
+    "headerHeight": 405,
+    "footerHeight": 166,
+    "note": "Identical at both 1440px and 390px viewport widths -- confirms the site is not responsive."
+  }
+}

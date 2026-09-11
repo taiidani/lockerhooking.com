@@ -1,0 +1,15 @@
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+<div class="gallery-index">
+  {{ range .Pages.ByWeight }}
+    {{ $cover := "" }}
+    {{ with .Params.images }}{{ $cover = (index . 0).file }}{{ end }}
+    <a class="gallery-index__item" href="{{ .RelPermalink }}">
+      {{ if $cover }}
+        <img src="{{ (printf "images/%s/%s" .File.BaseFileName $cover) | relURL }}" alt="{{ .Title }}" loading="lazy">
+      {{ end }}
+      <h2>{{ .Title }}</h2>
+    </a>
+  {{ end }}
+</div>
+{{ end }}

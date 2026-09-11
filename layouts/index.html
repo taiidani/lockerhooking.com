@@ -1,0 +1,41 @@
+{{ define "main" }}
+<div class="home-layout">
+  <div class="home-main">
+    <h1 class="page-title--script">{{ .Title }}</h1>
+
+    <div class="home-hero">
+      <div class="home-hero__photo">
+        <img src="{{ (printf "images/home/%s" .Params.heroImage) | relURL }}" alt="Donna Jacobson crocheting">
+      </div>
+      <div class="home-hero__intro">
+        <p class="home-hero__welcome">{{ .Params.welcomeHeading | default "WELCOME!" }}</p>
+        <a class="home-hero__shop-my" href="{{ site.Params.etsyUrl }}" target="_blank" rel="noopener">SHOP MY<br>ETSY SHOP</a>
+      </div>
+    </div>
+
+    <div class="carousel" data-carousel>
+      <div class="carousel__track" data-lightbox-group="home">
+        {{ range $i, $img := .Params.images }}
+          {{ $src := printf "images/home/%s" $img.file | relURL }}
+          <a class="carousel__slide{{ if eq $i 0 }} is-active{{ end }}" href="{{ $src }}" data-lightbox-item data-caption="{{ $img.title }}">
+            <img src="{{ $src }}" alt="{{ $img.title | default "" }}" loading="{{ if eq $i 0 }}eager{{ else }}lazy{{ end }}">
+            {{ with $img.title }}<span class="carousel__caption">{{ . }}</span>{{ end }}
+          </a>
+        {{ end }}
+      </div>
+      <button type="button" class="carousel__btn carousel__btn--prev" aria-label="Previous photo">&#8249;</button>
+      <button type="button" class="carousel__btn carousel__btn--next" aria-label="Next photo">&#8250;</button>
+    </div>
+    {{ with .Params.carouselHint }}<p class="carousel__hint">{{ . }}</p>{{ end }}
+    <p><a class="home-more-photos" href="{{ "galleries/" | relURL }}">More Photos Here!</a></p>
+  </div>
+
+  <aside class="shop-cta">
+    <img src="{{ "images/home/czt-logo-badge.jpg" | relURL }}" alt="CZT -- Certified Zentangle Teacher">
+    <a class="shop-cta__link" href="{{ site.Params.etsyUrl }}" target="_blank" rel="noopener">My Etsy Shop</a>
+    <a class="shop-cta__link" href="{{ site.Params.facebookUrl }}" target="_blank" rel="noopener">My Facebook Page</a>
+    <a class="shop-cta__link" href="{{ site.Params.flickrUrl }}" target="_blank" rel="noopener">Flickr Photos</a>
+    <a class="shop-cta__link" href="{{ site.Params.tangleAlaskaUrl }}" target="_blank" rel="noopener">Zentangle&reg;</a>
+  </aside>
+</div>
+{{ end }}

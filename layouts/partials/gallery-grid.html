@@ -1,0 +1,8 @@
+<div class="gallery-grid" data-lightbox-group="{{ .group }}">
+  {{ range .images }}
+    {{ $src := printf "images/%s/%s" $.dir .file | relURL }}
+    <a class="gallery-item" href="{{ $src }}" data-lightbox-item data-caption="{{ .title }}{{ with .description }} -- {{ . }}{{ end }}">
+      <img src="{{ $src }}" alt="{{ .title | default "" }}" loading="lazy">
+    </a>
+  {{ end }}
+</div>

@@ -1,0 +1,5 @@
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+{{ with .Content }}<div class="gallery-caption">{{ . }}</div>{{ end }}
+{{ partial "gallery-grid.html" (dict "images" .Params.images "dir" .File.BaseFileName "group" .File.BaseFileName) }}
+{{ end }}

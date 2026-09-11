@@ -1,0 +1,18 @@
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+<div class="about-intro">
+  {{ .Content }}
+</div>
+
+<div class="about-grid">
+  {{ range .Params.cards }}
+    <div class="about-card">
+      <div class="about-card__header">
+        <img src="{{ (printf "images/about-me/%s" .image) | relURL }}" alt="{{ .title }}">
+        <div class="about-card__title">{{ .title }}</div>
+      </div>
+      <div class="about-card__body">{{ .body | markdownify }}</div>
+    </div>
+  {{ end }}
+</div>
+{{ end }}

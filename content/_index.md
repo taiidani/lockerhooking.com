@@ -1,0 +1,22 @@
+---
+title: "Locker Hooking, Fiber Art, and Zentangle®"
+description: "Alaska Locker Hooking, Fiber Art, Zentangle, Alaskan Stuffies, Donna Jacobson, CZT (Certified Zentangle Teacher and Author) in Anchorage, Alaska. Classes."
+heroImage: "hero-donna-crocheting.jpg"
+welcomeHeading: "WELCOME!"
+carouselHint: "Use the arrows to move photos! Click on photo to enlarge!"
+images:
+  - file: "01-locker-hooking.jpg"
+    title: "Locker Hooking"
+  - file: "02-clip-bowl.jpg"
+    title: "Clip Bowl"
+  - file: "03-crocheted-round-rag-rug.jpg"
+    title: "Crocheted Round Rag Rug"
+  - file: "04-felted-nesting-bowls.jpg"
+    title: "Felted Nesting Bowls"
+  - file: "05-lh-piecedheart.jpg"
+    title: "LH-PiecedHeart"
+  - file: "06-my-first-book.jpg"
+    title: "My First Book"
+  - file: "07-stitchie-alaskan-stuffie.jpg"
+    title: "Stitchie Alaskan Stuffie"
+---
